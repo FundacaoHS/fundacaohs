@@ -197,6 +197,11 @@ header {
   color: var(--accent-green);
 }
 
+.channel-pill.ig:hover {
+  border-color: #e1306c;
+  color: #f77737;
+}
+
 .channel-pill.yt:hover {
   border-color: #ff3344;
   color: #ff4455;

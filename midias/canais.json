@@ -17,6 +17,20 @@
       }
     },
     {
+      "id": "instagram",
+      "nome": "Instagram Oficial",
+      "handle": "@fundacaohs",
+      "url": "https://instagram.com/fundacaohs",
+      "status": "planejado",
+      "foco": "Reels rápidos de bancada, stories do dia a dia do hackerspace em Jaraguá do Sul, fotos estéticas de placas/circuitos e carrosséis educativos.",
+      "assets": {
+        "avatar": "320x320",
+        "feed_quadrado": "1080x1080",
+        "feed_retrato": "1080x1350",
+        "stories_reels": "1080x1920 (9:16)"
+      }
+    },
+    {
       "id": "x",
       "nome": "X (antigo Twitter)",
       "handle": "@FundacaoHS",
