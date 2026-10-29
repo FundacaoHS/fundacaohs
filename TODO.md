@@ -15,6 +15,7 @@
 | 4 | **Lista de E-mail** | Média | ⚪ Backlog | Infra / DevOps | Sistema de newsletter/comunicação periódica com opt-in |
 | 5 | **Canal Telegram** | Média | ⚪ Backlog | Comunidade / Bot | Canal de anúncios + grupo comunitário e bot de broadcast |
 | 6 | **Canal IRC** | Média | ⚪ Backlog | Infra / Rede | Canal IRC na rede pública (ex.: Libera.Chat) + webchat |
+| 7 | **Gestão de Mídias (YouTube, X, Facebook)** | Alta | 🟢 Hub Configurado | Conteúdo / Comunidade | Roteiros de vídeo, copies, calendário editorial e matriz de canais |
 
 ---
 
@@ -64,8 +65,16 @@
 - [ ] Integrar cliente webchat (KiwiIRC / The Lounge) direto no site da fundação.
 - [ ] (Opcional) Avaliar bridge bidirecional entre IRC e Telegram.
 
+### 7. Gestão de Mídias Sociais (YouTube, X, Facebook)
+- [x] Criar estrutura de governança em `midias/` (`canais.json`, `README.md`).
+- [x] Redigir roteiro do 1º episódio para o YouTube: `001-a-volta-de-sp-para-jaragua.md`.
+- [x] Redigir pacote de postagens inaugurais para o X e Facebook em `midias/posts/`.
+- [x] Integrar badges e links de redes sociais na barra principal e na seção dedicada de `index.html`.
+- [ ] Gerar templates gráficos (banners, avatares, thumbnails no estilo cyber-hacker).
+- [ ] Automatizar broadcast em cascata (Blog/RSS -> X, Facebook, Telegram e IRC).
+
 ---
 
 ## 📈 Log de Evolução
 
-- **2026-10-29**: Inicialização do repositório, criação do `TODO.md` e sincronização do projeto com o Cérebro no Obsidian.
+- **2026-10-29**: Inicialização do repositório, criação do `TODO.md`, protótipo do site, identidade visual e central de mídias em `midias/`.

@@ -197,6 +197,21 @@ header {
   color: var(--accent-green);
 }
 
+.channel-pill.yt:hover {
+  border-color: #ff3344;
+  color: #ff4455;
+}
+
+.channel-pill.x:hover {
+  border-color: #ffffff;
+  color: #ffffff;
+}
+
+.channel-pill.fb:hover {
+  border-color: #1877f2;
+  color: #3b82f6;
+}
+
 /* ==========================================================================
    Sections & Layout
    ========================================================================== */

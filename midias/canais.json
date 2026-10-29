@@ -1,0 +1,77 @@
+{
+  "organizacao": "Fundação HS",
+  "dominio_oficial": "https://fundacaohs.cc",
+  "descricao": "Hub central de presença digital e canais comunitários da Fundação HS.",
+  "canais": [
+    {
+      "id": "youtube",
+      "nome": "YouTube Oficial",
+      "handle": "@FundacaoHS",
+      "url": "https://youtube.com/@FundacaoHS",
+      "status": "planejado",
+      "foco": "Vídeos de bancada, projetos makers, palestras, tours pelo espaço em Jaraguá do Sul e tutoriais de hardware/software.",
+      "assets": {
+        "banner": "2560x1440",
+        "avatar": "800x800",
+        "thumbnail": "1280x720 (16:9)"
+      }
+    },
+    {
+      "id": "x",
+      "nome": "X (antigo Twitter)",
+      "handle": "@FundacaoHS",
+      "url": "https://x.com/FundacaoHS",
+      "status": "planejado",
+      "foco": "Micro-updates em tempo real, status do espaço, threads de engenharia reversa, releases de projetos e interação rápida.",
+      "assets": {
+        "banner": "1500x500",
+        "avatar": "400x400"
+      }
+    },
+    {
+      "id": "facebook",
+      "nome": "Página no Facebook",
+      "handle": "FundacaoHS",
+      "url": "https://facebook.com/FundacaoHS",
+      "status": "planejado",
+      "foco": "Alcance comunitário regional em Jaraguá do Sul e Vale do Itapocu, eventos presenciais, oficinas abertas para iniciantes e álbuns de fotos.",
+      "assets": {
+        "capa": "820x312",
+        "avatar": "180x180"
+      }
+    },
+    {
+      "id": "telegram",
+      "nome": "Canal no Telegram",
+      "handle": "@fundacaohs",
+      "url": "https://t.me/fundacaohs",
+      "status": "planejado",
+      "foco": "Broadcast de novidades, avisos imediatos de abertura e grupo de discussão hacker."
+    },
+    {
+      "id": "irc",
+      "nome": "Canal IRC",
+      "handle": "#fundacaohs",
+      "url": "irc://irc.libera.chat/#fundacaohs",
+      "rede": "Libera.Chat",
+      "status": "planejado",
+      "foco": "Chat raiz em tempo real, bots de telemetria, logs de commit e presença histórica."
+    },
+    {
+      "id": "github",
+      "nome": "GitHub Org",
+      "handle": "FundacaoHS",
+      "url": "https://github.com/FundacaoHS",
+      "status": "ativo",
+      "foco": "Repositórios de código, esquemáticos de hardware (KiCad), documentação e sites."
+    },
+    {
+      "id": "rss",
+      "nome": "Feed RSS 2.0 / Atom",
+      "handle": "feed.xml",
+      "url": "https://fundacaohs.cc/feed.xml",
+      "status": "ativo",
+      "foco": "Distribuição aberta e descentralizada de artigos e notas técnicas sem algoritmos proprietários."
+    }
+  ]
+}
