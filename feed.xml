@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Fundação HS — Notícias e Notas de Bancada</title>
+    <link>https://fundacaohs.cc/</link>
+    <description>Cultura Hacker, Hardware Aberto, Software Livre e Gambiarra Criativa em Jaraguá do Sul / SC.</description>
+    <language>pt-BR</language>
+    <lastBuildDate>Thu, 29 Oct 2026 17:25:00 -0300</lastBuildDate>
+    <atom:link href="https://fundacaohs.cc/feed.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>A Volta do Hacker Space: de São Paulo para Jaraguá do Sul</title>
+      <link>https://fundacaohs.cc/#noticias</link>
+      <pubDate>Mon, 16 Mar 2026 02:44:00 +0000</pubDate>
+      <guid>https://fundacaohs.cc/post/a_volta/</guid>
+      <category>jaragua-do-sul</category>
+      <category>comunidade</category>
+      <category>fundacao-hs</category>
+      <description><![CDATA[
+        <p>Depois de anos rodando forte no core tecnológico de São Paulo, o nosso hackerspace está oficialmente <strong>migrando para Jaraguá do Sul</strong> — e isso não é só mudança de CEP, é <strong>hard reset de fase</strong>. Novo lugar, novo setup, mesma essência: gente curiosa, hardware aberto, código solto e ideias que não cabem em caixinha.</p>
+        <p>Jaraguá do Sul, com seu DNA industrial e uma galera cada vez mais ligada em tecnologia e inovação, é o terreno perfeito para esse próximo deploy. Aqui, a cultura maker não é só conceito: é prática, gambiarra criativa, protótipo em cima de protótipo e muita vontade de quebrar e remontar o mundo.</p>
+      ]]></description>
+    </item>
+  </channel>
+</rss>

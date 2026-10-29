@@ -1,0 +1,25 @@
+{
+  "api_compatibility": ["14"],
+  "space": "Fundação HS",
+  "logo": "https://fundacaohs.cc/assets/logo.png",
+  "url": "https://fundacaohs.cc",
+  "location": {
+    "address": "Jaraguá do Sul, SC, Brasil",
+    "lat": -26.4851,
+    "lon": -49.0792,
+    "timezone": "America/Sao_Paulo"
+  },
+  "contact": {
+    "irc": "irc://irc.libera.chat/#fundacaohs",
+    "telegram": "https://t.me/fundacaohs",
+    "email": "contato@fundacaohs.cc"
+  },
+  "issue_report_channels": ["email"],
+  "state": {
+    "open": false,
+    "message": "Fase de Deploy em Jaraguá do Sul / SC. Junte-se a nós no IRC e Telegram!"
+  },
+  "projects": [
+    "https://github.com/FundacaoHS"
+  ]
+}

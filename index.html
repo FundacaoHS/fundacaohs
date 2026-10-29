@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fundação HS — Hackerspace</title>
+  <meta name="description" content="Fundação HS: Cultura Hacker, Hardware Aberto, Software Livre e Gambiarra Criativa. De São Paulo para Jaraguá do Sul / SC.">
+  <meta name="theme-color" content="#080c10">
+
+  <!-- RSS Auto-Discovery -->
+  <link rel="alternate" type="application/rss+xml" title="Fundação HS — Feed RSS" href="/feed.xml">
+
+  <!-- SpaceAPI Discovery -->
+  <link rel="space-api" type="application/json" href="/public/spaceapi.json">
+
+  <!-- Fonts & Stylesheet -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- SpaceAPI Status Banner -->
+    <div class="space-status-banner" id="spaceStatus">
+      <div class="status-indicator">
+        <span class="status-dot"></span>
+        <span><strong>STATUS:</strong> DEPLOY EM JARAGUÁ DO SUL / SC (PORTAS FÍSICAS EM PREPARAÇÃO)</span>
+      </div>
+      <a href="public/spaceapi.json" class="spaceapi-link" target="_blank" rel="noopener">SpaceAPI v14</a>
+    </div>
+
+    <!-- Header & Brand -->
+    <header>
+      <pre class="brand-ascii">
+███████╗██╗   ██╗███╗   ██╗██████╗  █████╗  ██████╗ █████╗  ██████╗     ██╗  ██╗███████╗
+██╔════╝██║   ██║████╗  ██║██╔══██╗██╔══██╗██╔════╝██╔══██╗██╔═══██╗    ██║  ██║██╔════╝
+█████╗  ██║   ██║██╔██╗ ██║██║  ██║███████║██║     ███████║██║   ██║    ███████║███████╗
+██╔══╝  ██║   ██║██║╚██╗██║██║  ██║██╔══██║██║     ██╔══██║██║   ██║    ██╔══██║╚════██║
+██║     ╚██████╔╝██║ ╚████║██████╔╝██║  ██║╚██████╗██║  ██║╚██████╔╝    ██║  ██║███████║
+╚═╝      ╚═════╝ ╚═╝  ╚═══╝╚═════╝ ╚═╝  ╚═╝ ╚═════╝╚═╝  ╚═╝ ╚═════╝     ╚═╝  ╚═╝╚══════╝</pre>
+
+      <h1 style="font-size: 1.5rem; letter-spacing: -0.02em;">fundacaohs.cc</h1>
+      <p class="brand-tagline">
+        Cultura Hacker, Hardware Aberto, Software Livre e Gambiarra Criativa.
+      </p>
+
+      <!-- Communication Channels Bar -->
+      <nav class="channels-bar" aria-label="Canais Oficiais">
+        <a href="irc://irc.libera.chat/#fundacaohs" class="channel-pill irc">
+          <span>📡</span> IRC: #fundacaohs
+        </a>
+        <a href="https://t.me/fundacaohs" class="channel-pill" target="_blank" rel="noopener">
+          <span>✈️</span> Telegram: @fundacaohs
+        </a>
+        <a href="#newsletter" class="channel-pill">
+          <span>📬</span> Lista de E-mail
+        </a>
+        <a href="feed.xml" class="channel-pill rss">
+          <span>📰</span> Feed RSS
+        </a>
+        <a href="#wiki" class="channel-pill">
+          <span>📚</span> Wiki & Fotos
+        </a>
+        <a href="https://github.com/FundacaoHS" class="channel-pill" target="_blank" rel="noopener">
+          <span>🐙</span> GitHub
+        </a>
+      </nav>
+    </header>
+
+    <!-- Manifesto / Visão -->
+    <section>
+      <h2 class="section-title">Sobre o Espaço</h2>
+      <div class="manifesto-box">
+        <p>
+          A <strong>Fundação HS</strong> é um hackerspace independente orientado pelo princípio da <em>Do-ocracy</em> (quem faz, decide), pelo compartilhamento livre de conhecimento e pelo fascínio em compreender como as coisas realmente funcionam por dentro.
+        </p>
+        <p>
+          Aqui não há caixas fechadas: combinamos <span class="manifesto-highlight">código solto, bancadas de eletrônica, estações de solda, redes autônomas e tecnologia livre</span>. Se você tem curiosidade para quebrar, consertar, construir ou experimentar, você tem espaço por aqui.
+        </p>
+      </div>
+    </section>
+
+    <!-- Notícias / Notas de Bancada (RSS) -->
+    <section id="noticias">
+      <h2 class="section-title">Notas de Bancada & Notícias</h2>
+
+      <!-- Artigo Histórico Canônico -->
+      <article class="article-card">
+        <div class="article-meta">
+          <span>📅 16 Março 2026</span>
+          <span class="article-tag">#jaragua-do-sul</span>
+          <span class="article-tag">#comunidade</span>
+          <span class="article-tag">#fundacao-hs</span>
+        </div>
+        <h3 class="article-title">A Volta do Hacker Space: de São Paulo para Jaraguá do Sul</h3>
+        <div class="article-body">
+          <p>
+            Depois de anos rodando forte no core tecnológico de São Paulo, o nosso hackerspace está oficialmente <strong>migrando para Jaraguá do Sul</strong> — e isso não é só mudança de CEP, é <strong>hard reset de fase</strong>. Novo lugar, novo setup, mesma essência: gente curiosa, hardware aberto, código solto e ideias que não cabem em caixinha.
+          </p>
+          <br>
+          <p>
+            Jaraguá do Sul, com seu DNA industrial e uma comunidade vibrante ligada em tecnologia e inovação, é o terreno perfeito para esse próximo deploy. Aqui, a cultura maker não é só conceito: é prática, gambiarra criativa, protótipo em cima de protótipo e muita vontade de quebrar e remontar o mundo.
+          </p>
+        </div>
+      </article>
+    </section>
+
+    <!-- Áreas de Bancada & Iniciativas -->
+    <section id="iniciativas">
+      <h2 class="section-title">Áreas de Bancada & Oficinas</h2>
+      <div class="grid-2">
+        <div class="initiative-card">
+          <div class="card-header">
+            <span>⚡</span>
+            <h3>Hardware & Circuitos</h3>
+          </div>
+          <p class="card-desc">
+            Microcontroladores (ESP32, RP2040, AVR), soldagem SMD, osciloscópios, engenharia reversa de hardware e prototipagem de PCBs.
+          </p>
+        </div>
+
+        <div class="initiative-card">
+          <div class="card-header">
+            <span>🐧</span>
+            <h3>Software Livre & Unix</h3>
+          </div>
+          <p class="card-desc">
+            Sistemas operacionais abertos, kernels, Rust, C, redes locais resilientes, self-hosting e desenvolvimento ético descentralizado.
+          </p>
+        </div>
+
+        <div class="initiative-card">
+          <div class="card-header">
+            <span>🛡️</span>
+            <h3>Cibersegurança & Redes</h3>
+          </div>
+          <p class="card-desc">
+            Criptografia aplicada, privacidade digital, radiofrequência (SDR), auditoria defensiva e combate à vigilância em massa.
+          </p>
+        </div>
+
+        <div class="initiative-card">
+          <div class="card-header">
+            <span>📸</span>
+            <h3 id="wiki">Wiki com Fotos & Acervo</h3>
+          </div>
+          <p class="card-desc">
+            Documentação aberta de projetos, manuais de bancada e memória histórica fotográfica das oficinas e encontros.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lista de E-mail / Newsletter -->
+    <section id="newsletter">
+      <h2 class="section-title">Fique Conectado</h2>
+      <div class="newsletter-box">
+        <h3>Lista de E-mail da Fundação HS</h3>
+        <p style="color: var(--text-muted); font-size: 0.9rem; margin-top: 0.25rem;">
+          Receba avisos de encontros, oficinas de bancada e relatórios técnicos. Sem spam, sem rastreadores comerciais.
+        </p>
+
+        <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Em breve! O sistema de mailing list está em configuração.');">
+          <input type="email" class="input-email" placeholder="seu-email@dominio.org" required>
+          <button type="submit" class="btn-submit">INSCREVER-SE</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer>
+      <div class="footer-row">
+        <div>
+          <span>FUNDAÇÃO HS</span> · Hackerspace de Jaraguá do Sul / SC
+        </div>
+        <div>
+          <span>Domínio Oficial:</span> 
+          <a href="https://fundacaohs.cc" class="footer-link">fundacaohs.cc</a>
+        </div>
+      </div>
+
+      <div class="footer-row" style="margin-top: 0.5rem; color: var(--text-faint);">
+        <div>
+          Licença: <a href="https://creativecommons.org/licenses/by-sa/4.0/" class="footer-link" target="_blank" rel="noopener">CC BY-SA 4.0</a> · Código & Hardware Abertos.
+        </div>
+        <div>
+          SpaceAPI: <a href="public/spaceapi.json" class="footer-link">/public/spaceapi.json</a> · Feed: <a href="feed.xml" class="footer-link">/feed.xml</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+</body>
+</html>
