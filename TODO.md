@@ -9,9 +9,9 @@
 
 | # | Módulo / Frente | Prioridade | Status | Responsável | Descrição Breve |
 |---|-----------------|------------|--------|-------------|-----------------|
-| 1 | **Site Oficial** | Alta | 🟡 A Fazer (Próxima) | Frontend / Tron | Portal institucional público, leve, responsivo e estático |
+| 1 | **Site Oficial** | Alta | 🟡 Protótipo Pronto (Em Revisão) | Frontend / Tron | Portal institucional público, leve, responsivo e estático |
 | 2 | **Wiki com Fotos** | Alta | ⚪ Backlog | Frontend / Docs | Base de conhecimento e acervo fotográfico histórico |
-| 3 | **RSS de Notícias** | Alta | ⚪ Backlog | Dev / SEO | Feed XML/Atom com auto-discovery integrado ao site |
+| 3 | **RSS de Notícias** | Alta | 🟢 feed.xml Criado | Dev / SEO | Feed XML/Atom com auto-discovery integrado ao site |
 | 4 | **Lista de E-mail** | Média | ⚪ Backlog | Infra / DevOps | Sistema de newsletter/comunicação periódica com opt-in |
 | 5 | **Canal Telegram** | Média | ⚪ Backlog | Comunidade / Bot | Canal de anúncios + grupo comunitário e bot de broadcast |
 | 6 | **Canal IRC** | Média | ⚪ Backlog | Infra / Rede | Canal IRC na rede pública (ex.: Libera.Chat) + webchat |
