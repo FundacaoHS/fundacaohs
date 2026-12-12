@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Fundação HS — Links Oficiais</title>
-  <meta name="description" content="Central de links oficiais da Fundação HS: Hackerspace em Jaraguá do Sul / SC.">
+  <title>Fundação Hacker Space — Links Oficiais</title>
+  <meta name="description" content="Central de links oficiais da Fundação Hacker Space: Hackerspace em Jaraguá do Sul / SC.">
   <meta name="theme-color" content="#080c10">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -18,22 +18,13 @@
       margin: 2rem auto;
       text-align: center;
     }
-    .links-avatar {
-      width: 96px;
-      height: 96px;
-      border-radius: 50%;
-      border: 2px solid var(--accent-green);
-      padding: 4px;
-      background: var(--bg-card);
+    .links-logo {
+      display: block;
+      width: auto;
+      height: 160px;
+      aspect-ratio: 744 / 1052;
       margin: 0 auto 1rem;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-family: var(--font-mono);
-      font-size: 1.8rem;
-      font-weight: 700;
-      color: var(--accent-green);
-      box-shadow: 0 0 16px rgba(0, 255, 102, 0.2);
+      filter: invert(1) drop-shadow(0 0 14px rgba(0, 229, 255, 0.25));
     }
     .links-list {
       display: flex;
@@ -78,8 +69,8 @@
 <body>
 
   <div class="container links-wrapper">
-    <div class="links-avatar">HS</div>
-    <h1 style="font-size: 1.4rem;">Fundação HS</h1>
+    <img class="links-logo" src="assets/logo.svg" alt="Logo da Fundação Hacker Space" width="744" height="1052" decoding="async">
+    <h1 style="font-size: 1.4rem;">Fundação Hacker Space</h1>
     <p style="color: var(--text-muted); font-size: 0.9rem; margin-top: 0.25rem; font-family: var(--font-mono);">
       Hackerspace · Jaraguá do Sul / SC
     </p>
@@ -118,7 +109,7 @@
     </div>
 
     <footer style="margin-top: 2.5rem; font-size: 0.75rem;">
-      <p>Fundação HS · Do-ocracy & Open Knowledge</p>
+      <p>Fundação Hacker Space · Do-ocracy & Open Knowledge</p>
       <p style="margin-top: 0.25rem;"><a href="index.html" class="footer-link">Voltar ao site principal</a></p>
     </footer>
   </div>
