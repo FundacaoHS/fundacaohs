@@ -6,24 +6,26 @@
 
 ## 🚀 1. Hospedagem via Cloudflare Pages
 
-O site `fundacaohs.cc` é estático, leve e ultra-rápido, ideal para o **Cloudflare Pages**:
-- **Custo:** R$ 0 / mês (tier gratuito generoso).
-- **Rede:** Servido diretamente de centenas de data centers ao redor do mundo (incluindo Brasil: São Paulo, Rio, Porto Alegre, Curitiba, etc.).
-- **Deploy Automático:** Conectado ao repositório GitHub (`FundacaoHS/fundacaohs`) — cada commit na branch `master` faz build e deploy instantâneo em menos de 10 segundos.
-- **SSL/TLS:** Certificado gerenciado automaticamente e renovado sem intervenção manual.
+O site `fundacaohs.cc` é estático e é servido pelo **Cloudflare Pages** (projeto `fundacaohs`, conta `Leandro.recebe@gmail.com`, production branch `main`).
+- **Custo:** R$ 0 / mês (tier gratuito).
+- **Rede:** servido da borda da Cloudflare (CDN global, incluindo Brasil).
+- **SSL/TLS:** certificado gerenciado e renovado automaticamente.
+- **Domínios custom:** `fundacaohs.cc`, `www.fundacaohs.cc` e `fundacaohs.org` apontam (CNAME proxied) para `fundacaohs.pages.dev`.
 
-### Como Conectar o Cloudflare Pages ao GitHub:
-1. Acesse o painel da Cloudflare -> **Compute (Workers & Pages)** -> **Pages** -> **Create a project**.
-2. Selecione **Connect to Git** e autorize a organização **FundacaoHS**.
-3. Selecione o repositório `fundacaohs`.
-4. Configuração de Build:
-   - **Framework preset:** `None`
-   - **Build command:** *(deixar vazio)*
-   - **Build output directory:** `/` (ou a raiz do repo onde reside o `index.html`)
-5. Clique em **Save and Deploy**.
-6. Em **Custom Domains**, vincule:
-   - `fundacaohs.cc`
-   - `www.fundacaohs.cc`
+### Deploy (upload direto — SEM build automático de Git)
+> **Estado real (2026-12-12):** o deploy é **manual por upload direto** (Wrangler). **Não** existe conexão Git/CI nem build automático — a versão anterior desta doc descrevia um fluxo "Connect to Git" que nunca foi ativado.
+
+A partir da raiz do repositório:
+1. Monte o diretório estático do site (somente os arquivos servidos; sem `docs/` e `TODO.md`).
+2. Publique com o Wrangler, autenticando pelo token do cofre:
+   ```bash
+   npx wrangler pages deploy <dir> --project-name fundacaohs --branch main
+   ```
+   - Token da API: `pass:services/cloudflare/pages-token` (escopos: Pages Write; DNS Write + Zone Read de `fundacaohs.cc` e `fundacaohs.org`).
+   - Injete o token como `CLOUDFLARE_API_TOKEN` via `iam-secret.sh exec` / `pass` — nunca em texto claro.
+
+**Histórico:** o site já esteve no **GitHub Pages** (repo `FundacaoHS/Site`, branch `gh-pages`, IPs `185.199.108-111.153`). Em 2026-12-12 migrou para Cloudflare Pages (corte de DNS dos A/CNAME do GitHub para `fundacaohs.pages.dev`, e-mail routing preservado). O Pages do GitHub ficou órfão (o GitHub não permite desativá-lo via API nesse repo; remover pelo painel se desejado).
+**Pendência opcional:** automatizar o deploy via GitHub Actions no push para `master`.
 
 ---
 
