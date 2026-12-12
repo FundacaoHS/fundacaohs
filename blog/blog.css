@@ -1,0 +1,35 @@
+/* Blog — extensões ao design system (../assets/style.css). Só classes novas "blog-*". */
+.blog-header { text-align: center; padding-bottom: 1.25rem; margin-bottom: 2rem; }
+.blog-header .brand-logo { height: clamp(96px, 22vw, 140px); margin: 0 auto; }
+.blog-header .brand-name { margin-top: .5rem; font-size: clamp(1.3rem, 4vw, 1.8rem); }
+.blog-nav { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; margin-top: 1rem; }
+.blog-nav a, .blog-btn {
+  font-family: var(--font-mono); font-size: .85rem; color: var(--text-primary);
+  text-decoration: none; padding: .35rem .8rem; background: var(--bg-surface);
+  border: 1px solid var(--border-dim); border-radius: 2px; transition: border-color .2s, color .2s;
+}
+.blog-nav a:hover, .blog-nav a[aria-current="page"], .blog-btn:hover { border-color: var(--accent-cyan); color: var(--accent-cyan); }
+.blog-nav a:focus-visible, .blog-btn:focus-visible, .post-card h2 a:focus-visible { outline: 2px solid var(--accent-cyan); outline-offset: 3px; }
+.blog-intro { color: var(--text-muted); max-width: 62ch; margin-bottom: 1.5rem; }
+
+.post-list { display: grid; gap: 1.25rem; list-style: none; }
+.post-card { background: var(--bg-surface); border: 1px solid var(--border-dim); border-radius: 2px; padding: 1.5rem; transition: border-color .2s, transform .2s; }
+.post-card:hover, .post-card:focus-within { border-color: var(--accent-cyan); transform: translateY(-2px); }
+.post-card h2 { font-size: 1.3rem; margin: .25rem 0 .6rem; }
+.post-card h2 a { color: var(--text-primary); text-decoration: none; }
+.post-card h2 a:hover { color: var(--accent-cyan); }
+.post-card p { color: var(--text-muted); font-size: .95rem; margin-bottom: 1rem; }
+.post-read { font-family: var(--font-mono); font-size: .85rem; color: var(--accent-green); text-decoration: none; }
+.post-read:hover { text-decoration: underline; }
+.post-meta { flex-wrap: wrap; }
+
+.post-full { max-width: 72ch; margin: 0 auto; }
+.post-full h1 { font-size: clamp(1.6rem, 5vw, 2.3rem); line-height: 1.2; margin: .5rem 0 1.5rem; letter-spacing: -.02em; }
+.post-content { color: var(--text-primary); font-size: 1.05rem; line-height: 1.75; }
+.post-content p { margin-bottom: 1.1rem; color: #cfd8e3; }
+.post-content h2 { font-size: 1.3rem; margin: 2rem 0 .75rem; color: var(--accent-cyan); }
+.post-content a { color: var(--accent-cyan); }
+.post-content ul { margin: 0 0 1.1rem 1.4rem; color: #cfd8e3; }
+.post-content code { font-family: var(--font-mono); background: var(--bg-card); padding: .1rem .35rem; border-radius: 2px; font-size: .9em; }
+.post-foot { margin-top: 2.5rem; padding-top: 1.25rem; border-top: 1px dashed var(--border-dim); }
+@media (prefers-reduced-motion: reduce) { .post-card { transition: none; } .post-card:hover { transform: none; } }

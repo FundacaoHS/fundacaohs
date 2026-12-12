@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog — Fundação Hacker Space</title>
+  <meta name="description" content="Notas de bancada, projetos e novidades da Fundação Hacker Space, Jaraguá do Sul / SC.">
+  <meta name="theme-color" content="#080c10">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="../favicon-16x16.png">
+  <link rel="icon" href="../favicon.ico" sizes="48x48">
+  <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+
+  <link rel="alternate" type="application/rss+xml" title="Fundação Hacker Space — Feed RSS" href="/feed.xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="stylesheet" href="blog.css">
+</head>
+<!--
+  COMO ADICIONAR UM POST (blog estático, sem build)
+  1. Duplique blog/bem-vindo-ao-blog.html -> blog/<slug-do-post>.html
+     (slug minúsculo, sem acento, hifens). Edite título, <time datetime>, tags,
+     <meta description> e o corpo dentro de <div class="post-content">.
+  2. Neste arquivo, duplique um <li class="post-card"> abaixo e COLE-O NO TOPO da
+     lista (mais novo primeiro). Ajuste título, data, tags, resumo e o href.
+  3. Em ../feed.xml, duplique um <item> (no topo) com <link>https://fundacaohs.cc/blog/<slug>.html</link>,
+     <pubDate> RFC-822, <guid> e atualize <lastBuildDate>.
+-->
+<body>
+  <div class="container">
+    <header class="blog-header">
+      <a class="brand-logo-link" href="../" aria-label="Fundação Hacker Space — início">
+        <img class="brand-logo" src="../assets/logo.svg" alt="Logo da Fundação Hacker Space" width="744" height="1052" decoding="async">
+      </a>
+      <p class="brand-name">Fundação Hacker Space</p>
+      <nav class="blog-nav" aria-label="Navegação do blog">
+        <a href="../">← Home</a>
+        <a href="./" aria-current="page">Blog</a>
+        <a href="../feed.xml">📰 RSS</a>
+      </nav>
+    </header>
+    <main>
+      <h1 class="section-title">Blog</h1>
+      <p class="blog-intro">Notas de bancada, projetos e novidades da Fundação Hacker Space.</p>
+      <ul class="post-list">
+        <li class="post-card">
+          <div class="article-meta post-meta">
+            <time datetime="2026-12-12">📅 12 Dezembro 2026</time>
+            <span class="article-tag">#blog</span> <span class="article-tag">#fundacao-hs</span>
+          </div>
+          <h2><a href="bem-vindo-ao-blog.html">Bem-vindo ao Blog da Fundação Hacker Space</a></h2>
+          <p>Nasce o espaço para registrar projetos, experimentos e novidades da bancada.</p>
+          <a class="post-read" href="bem-vindo-ao-blog.html" aria-label="Ler: Bem-vindo ao Blog da Fundação Hacker Space">Ler →</a>
+        </li>
+        <li class="post-card">
+          <div class="article-meta post-meta">
+            <time datetime="2026-03-16">📅 16 Março 2026</time>
+            <span class="article-tag">#jaragua-do-sul</span> <span class="article-tag">#comunidade</span> <span class="article-tag">#fundacao-hs</span>
+          </div>
+          <h2><a href="a-volta-do-hacker-space.html">A Volta do Hacker Space: de São Paulo para Jaraguá do Sul</a></h2>
+          <p>Depois de anos em São Paulo, o hackerspace migra para Jaraguá do Sul: novo lugar, novo setup, mesma essência.</p>
+          <a class="post-read" href="a-volta-do-hacker-space.html" aria-label="Ler: A Volta do Hacker Space">Ler →</a>
+        </li>
+      </ul>
+    </main>
+    <footer>
+      <div class="footer-row">
+        <div><span>FUNDAÇÃO HACKER SPACE</span> · Hackerspace de Jaraguá do Sul / SC</div>
+        <div><a href="../" class="footer-link">fundacaohs.cc</a> · <a href="../feed.xml" class="footer-link">/feed.xml</a></div>
+      </div>
+      <div class="footer-row" style="color: var(--text-faint);">
+        <div>Licença: <a href="https://creativecommons.org/licenses/by-sa/4.0/" class="footer-link" target="_blank" rel="noopener">CC BY-SA 4.0</a></div>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
