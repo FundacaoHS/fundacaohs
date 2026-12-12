@@ -424,3 +424,27 @@ footer {
 .footer-link:hover {
   text-decoration: underline;
 }
+
+.footer-media {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem 1rem;
+  padding: 0.9rem 0;
+  margin-bottom: 0.5rem;
+  border-bottom: 1px dashed var(--border-dim);
+}
+
+.footer-media a {
+  color: var(--text-primary);
+  text-decoration: none;
+  padding: 0.25rem 0.6rem;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-dim);
+  border-radius: 2px;
+  transition: border-color 0.2s, color 0.2s;
+}
+
+.footer-media a:hover {
+  border-color: var(--accent-green);
+  color: var(--accent-green);
+}
