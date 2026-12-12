@@ -37,7 +37,7 @@
 
 ### 0. Pré-Requisito de Identidade & E-mail Institucional (Cloudflare + IAM)
 - [x] Domínio `fundacaohs.cc` e e-mail na **Cloudflare** (Email Routing).
-- [ ] Confirmar/garantir alias único unificado na Cloudflare: **`contato@fundacaohs.cc`** (usado para institucional, redes sociais, YouTube e lista).
+- [x] Alias único unificado ativo na Cloudflare: **`contato@fundacaohs.cc` → `leandro.recebe@gmail.com`** (validado via API).
 - [ ] Criar conta Google dedicada da Fundação HS usando `contato@fundacaohs.cc` e registrar credenciais/2FA no `pass` via `iam-app`.
 
 ### 1. Site Oficial (`fundacaohs.cc`)
@@ -65,7 +65,7 @@
 - [ ] **Passo 1:** Criar/preparar a conta Google própria da Fundação HS (e-mail institucional + 2FA no `pass` via `iam-app`).
 - [ ] **Passo 2:** No canal atual (vinculado ao seu e-mail pessoal), converter para **Conta de Marca (Brand Account)** nas configurações avançadas do YouTube, caso ainda seja canal pessoal.
 - [ ] **Passo 3:** Adicionar a conta Google da Fundação HS como **Proprietário (Owner)** da Conta de Marca, aguardar o prazo de segurança do Google (7 dias) e transferir para **Proprietário Principal (Primary Owner)**, removendo o e-mail pessoal depois de validado.
-- [ ] **Passo 4:** Atualizar bio, banner (`2560x1440`), avatar (`800x800`) e links para `fundacaohs.cc`.
+- [x] **Passo 4:** Atualizar bio (`midias/guia-criacao-contas.md`), aplicar banner (`midias/assets/youtube-banner.png`, `2560x1440`), avatar (`midias/assets/youtube-avatar.png`, `800x800`), marca d'água e links para `fundacaohs.cc` no YouTube Studio.
 - [ ] **Passo 5:** Gravar e publicar Episódio #001 (`midias/roteiros-youtube/001-a-volta-de-sp-para-jaragua.md`).
 
 ### 6. Instagram (`@fundacaohs`)

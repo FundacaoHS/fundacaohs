@@ -7,13 +7,14 @@
       "id": "youtube",
       "nome": "YouTube Oficial",
       "handle": "@FundacaoHS",
-      "url": "https://youtube.com/@FundacaoHS",
-      "status": "planejado",
+      "channel_id": "UCRvLhbpxM3NlIxi6cSEs5gQ",
+      "url": "https://www.youtube.com/channel/UCRvLhbpxM3NlIxi6cSEs5gQ",
+      "status": "ativo",
       "foco": "Vídeos de bancada, projetos makers, palestras, tours pelo espaço em Jaraguá do Sul e tutoriais de hardware/software.",
       "assets": {
-        "banner": "2560x1440",
-        "avatar": "800x800",
-        "thumbnail": "1280x720 (16:9)"
+        "banner": "2560x1440 (midias/assets/youtube-banner.png)",
+        "avatar": "800x800 (midias/assets/youtube-avatar.png)",
+        "thumbnail": "1280x720 (16:9) (midias/assets/youtube-thumb-001.png)"
       }
     },
     {
@@ -33,9 +34,9 @@
     {
       "id": "x",
       "nome": "X (antigo Twitter)",
-      "handle": "@FundacaoHS",
-      "url": "https://x.com/FundacaoHS",
-      "status": "planejado",
+      "handle": "@fundacaohacker",
+      "url": "https://x.com/fundacaohacker",
+      "status": "ativo",
       "foco": "Micro-updates em tempo real, status do espaço, threads de engenharia reversa, releases de projetos e interação rápida.",
       "assets": {
         "banner": "1500x500",

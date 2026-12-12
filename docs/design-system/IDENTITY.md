@@ -80,6 +80,9 @@ A paleta equilibra a sobriedade de um terminal escuro com cores de status de ban
 
 ## 5. Logotipo & Marca (`fundacaohs.cc`)
 
-- **Assinatura Textual:** `[ FUNDAÇÃO HS ]` ou `fundacao:~$ hs`
+- **Símbolo Canônico (Imutável):** Silhueta estilizada de **Isaac Asimov** (cabelo, costeletas e óculos) — arquivo vetorial oficial em [`assets/logo.svg`](../../assets/logo.svg) (origem histórica em `latex/Fundacao/img/asimov.svg` e `latex/Site/assets/logo.svg`). **Proibido substituir ou redesenhar o símbolo.**
+- **Aplicação de Cores:**
+  - Fundo claro (`#ffffff` / `#e6edf3`): silhueta preta (`#000000`).
+  - Fundo escuro (`#080c10` / `#0f171e`): silhueta branca (`#e6edf3`) ou verde fósforo (`#00ff66`), mantendo os traços originais sem distorção.
+- **Assinatura Textual:** `FUNDAÇÃO HS` / `[ FUNDAÇÃO HS ]` ou `fundacao:~$ hs`
 - **Slogan:** *Cultura Hacker, Hardware Aberto & Gambiarra Criativa em Jaraguá do Sul.*
-- **Ícone:** Terminal de console estilizado integrando trilhas de circuito impresso (PCB) e ondas de rádio/telecomunicação.
